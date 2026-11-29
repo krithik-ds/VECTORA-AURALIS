@@ -1,0 +1,76 @@
+filepath,species,sex,is_vector,f0_approx,recording_id
+synthetic/aedes/aedes_female_0010.wav,Aedes aegypti,Female,1,503.3753641520305,rec_aedes_002
+synthetic/aedes/aedes_female_0011.wav,Aedes aegypti,Female,1,458.3988487837513,rec_aedes_002
+synthetic/aedes/aedes_female_0012.wav,Aedes aegypti,Female,1,468.9725956073504,rec_aedes_002
+synthetic/aedes/aedes_female_0013.wav,Aedes aegypti,Female,1,463.402228420319,rec_aedes_002
+synthetic/aedes/aedes_female_0014.wav,Aedes aegypti,Female,1,456.35366256881304,rec_aedes_002
+synthetic/aedes/aedes_female_0050.wav,Aedes aegypti,Female,1,483.67894469041164,rec_aedes_010
+synthetic/aedes/aedes_female_0051.wav,Aedes aegypti,Female,1,462.91218797128545,rec_aedes_010
+synthetic/aedes/aedes_female_0052.wav,Aedes aegypti,Female,1,499.0159370969901,rec_aedes_010
+synthetic/aedes/aedes_female_0053.wav,Aedes aegypti,Female,1,479.51018317548795,rec_aedes_010
+synthetic/aedes/aedes_female_0054.wav,Aedes aegypti,Female,1,514.5173624931311,rec_aedes_010
+synthetic/aedes/aedes_male_0010.wav,Aedes aegypti,Male,0,680.0126578286712,rec_aedes_002
+synthetic/aedes/aedes_male_0011.wav,Aedes aegypti,Male,0,779.5790583335047,rec_aedes_002
+synthetic/aedes/aedes_male_0012.wav,Aedes aegypti,Male,0,729.5872666352539,rec_aedes_002
+synthetic/aedes/aedes_male_0013.wav,Aedes aegypti,Male,0,744.1304020187813,rec_aedes_002
+synthetic/aedes/aedes_male_0014.wav,Aedes aegypti,Male,0,735.1043108886647,rec_aedes_002
+synthetic/aedes/aedes_male_0050.wav,Aedes aegypti,Male,0,667.3712605548179,rec_aedes_010
+synthetic/aedes/aedes_male_0051.wav,Aedes aegypti,Male,0,756.4859174305614,rec_aedes_010
+synthetic/aedes/aedes_male_0052.wav,Aedes aegypti,Male,0,704.951400001764,rec_aedes_010
+synthetic/aedes/aedes_male_0053.wav,Aedes aegypti,Male,0,721.5610425354441,rec_aedes_010
+synthetic/aedes/aedes_male_0054.wav,Aedes aegypti,Male,0,724.2639847726555,rec_aedes_010
+synthetic/culex/culex_female_0045.wav,Culex quinquefasciatus,Female,0,414.8025317797151,rec_culex_009
+synthetic/culex/culex_female_0046.wav,Culex quinquefasciatus,Female,0,410.57878094164573,rec_culex_009
+synthetic/culex/culex_female_0047.wav,Culex quinquefasciatus,Female,0,405.1557632943644,rec_culex_009
+synthetic/culex/culex_female_0048.wav,Culex quinquefasciatus,Female,0,393.82222955245555,rec_culex_009
+synthetic/culex/culex_female_0049.wav,Culex quinquefasciatus,Female,0,384.1698924099821,rec_culex_009
+synthetic/culex/culex_female_0050.wav,Culex quinquefasciatus,Female,0,400.7257273869587,rec_culex_010
+synthetic/culex/culex_female_0051.wav,Culex quinquefasciatus,Female,0,435.72043192248105,rec_culex_010
+synthetic/culex/culex_female_0052.wav,Culex quinquefasciatus,Female,0,395.5116946348852,rec_culex_010
+synthetic/culex/culex_female_0053.wav,Culex quinquefasciatus,Female,0,396.6195941335727,rec_culex_010
+synthetic/culex/culex_female_0054.wav,Culex quinquefasciatus,Female,0,406.45213111357185,rec_culex_010
+synthetic/culex/culex_female_0055.wav,Culex quinquefasciatus,Female,0,408.9814937808092,rec_culex_011
+synthetic/culex/culex_female_0056.wav,Culex quinquefasciatus,Female,0,394.02038926613255,rec_culex_011
+synthetic/culex/culex_female_0057.wav,Culex quinquefasciatus,Female,0,439.23871131151463,rec_culex_011
+synthetic/culex/culex_female_0058.wav,Culex quinquefasciatus,Female,0,438.7507242294714,rec_culex_011
+synthetic/culex/culex_female_0059.wav,Culex quinquefasciatus,Female,0,417.3330260978948,rec_culex_011
+synthetic/culex/culex_male_0045.wav,Culex quinquefasciatus,Male,0,586.9732604603327,rec_culex_009
+synthetic/culex/culex_male_0046.wav,Culex quinquefasciatus,Male,0,587.288464021579,rec_culex_009
+synthetic/culex/culex_male_0047.wav,Culex quinquefasciatus,Male,0,590.7589905148269,rec_culex_009
+synthetic/culex/culex_male_0048.wav,Culex quinquefasciatus,Male,0,583.1028450240032,rec_culex_009
+synthetic/culex/culex_male_0049.wav,Culex quinquefasciatus,Male,0,573.3384139158039,rec_culex_009
+synthetic/culex/culex_male_0050.wav,Culex quinquefasciatus,Male,0,564.9601119478466,rec_culex_010
+synthetic/culex/culex_male_0051.wav,Culex quinquefasciatus,Male,0,629.467705728383,rec_culex_010
+synthetic/culex/culex_male_0052.wav,Culex quinquefasciatus,Male,0,610.9639099565417,rec_culex_010
+synthetic/culex/culex_male_0053.wav,Culex quinquefasciatus,Male,0,612.6650075976585,rec_culex_010
+synthetic/culex/culex_male_0054.wav,Culex quinquefasciatus,Male,0,603.2079748905522,rec_culex_010
+synthetic/culex/culex_male_0055.wav,Culex quinquefasciatus,Male,0,564.82514662853,rec_culex_011
+synthetic/culex/culex_male_0056.wav,Culex quinquefasciatus,Male,0,637.9749822644474,rec_culex_011
+synthetic/culex/culex_male_0057.wav,Culex quinquefasciatus,Male,0,621.3253013827773,rec_culex_011
+synthetic/culex/culex_male_0058.wav,Culex quinquefasciatus,Male,0,619.3303304279034,rec_culex_011
+synthetic/culex/culex_male_0059.wav,Culex quinquefasciatus,Male,0,625.3813694918302,rec_culex_011
+synthetic/anopheles/anopheles_female_0055.wav,Anopheles gambiae,Female,1,449.5499890158172,rec_anopheles_011
+synthetic/anopheles/anopheles_female_0056.wav,Anopheles gambiae,Female,1,420.1446972255415,rec_anopheles_011
+synthetic/anopheles/anopheles_female_0057.wav,Anopheles gambiae,Female,1,469.8142500526691,rec_anopheles_011
+synthetic/anopheles/anopheles_female_0058.wav,Anopheles gambiae,Female,1,426.05061195572387,rec_anopheles_011
+synthetic/anopheles/anopheles_female_0059.wav,Anopheles gambiae,Female,1,433.519263699695,rec_anopheles_011
+synthetic/anopheles/anopheles_male_0055.wav,Anopheles gambiae,Male,0,618.1365844215111,rec_anopheles_011
+synthetic/anopheles/anopheles_male_0056.wav,Anopheles gambiae,Male,0,659.0384144337855,rec_anopheles_011
+synthetic/anopheles/anopheles_male_0057.wav,Anopheles gambiae,Male,0,645.493548107333,rec_anopheles_011
+synthetic/anopheles/anopheles_male_0058.wav,Anopheles gambiae,Male,0,623.7413284733277,rec_anopheles_011
+synthetic/anopheles/anopheles_male_0059.wav,Anopheles gambiae,Male,0,685.5592689303949,rec_anopheles_011
+synthetic/noise/noise_fan_0015.wav,Other / Non-Target,None,0,0.0,rec_noise_003
+synthetic/noise/noise_fan_0016.wav,Other / Non-Target,None,0,0.0,rec_noise_003
+synthetic/noise/noise_fan_0017.wav,Other / Non-Target,None,0,0.0,rec_noise_003
+synthetic/noise/noise_fan_0018.wav,Other / Non-Target,None,0,0.0,rec_noise_003
+synthetic/noise/noise_rain_0019.wav,Other / Non-Target,None,0,0.0,rec_noise_003
+synthetic/noise/noise_rain_0055.wav,Other / Non-Target,None,0,0.0,rec_noise_011
+synthetic/noise/noise_wind_0056.wav,Other / Non-Target,None,0,0.0,rec_noise_011
+synthetic/noise/noise_fan_0057.wav,Other / Non-Target,None,0,0.0,rec_noise_011
+synthetic/noise/noise_fan_0058.wav,Other / Non-Target,None,0,0.0,rec_noise_011
+synthetic/noise/noise_rain_0059.wav,Other / Non-Target,None,0,0.0,rec_noise_011
+synthetic/noise/noise_rain_0065.wav,Other / Non-Target,None,0,0.0,rec_noise_013
+synthetic/noise/noise_rain_0066.wav,Other / Non-Target,None,0,0.0,rec_noise_013
+synthetic/noise/noise_wind_0067.wav,Other / Non-Target,None,0,0.0,rec_noise_013
+synthetic/noise/noise_rain_0068.wav,Other / Non-Target,None,0,0.0,rec_noise_013
+synthetic/noise/noise_wind_0069.wav,Other / Non-Target,None,0,0.0,rec_noise_013

@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# System / OS
+.DS_Store
+__MACOSX/
+._*
+
+# Raw bulk datasets & archives (exclude bulky raw downloads to keep git repo light & fast)
+data/raw/wingbeats_real/*.zip
+data/raw/wingbeats_real/
+data/processed_clips/
+sample_buzz.wav
+
+# Keep dataset split CSVs and synthetic samples tracked
+!data/splits/*.csv
+!data/synthetic/
+
+# IDE
+.idea/
+.vscode/
